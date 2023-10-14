@@ -35,7 +35,7 @@ Elle aimerait que le produit soit développé en python de manière à pouvoir l
 
 ### Méthode et planning 
 
-Non spécifié, offre à discuter. 
+Une réunion de feedback est prévue toutes les 2 semaines avec la cliente.  
 
 ### MVP
 
@@ -43,4 +43,4 @@ Le produit minimal fonctionnel est un petit programme en lignes de commandes qui
 
 ### Cadre budgétaire 
 
-Non spécifié, à discuter. 
+une estimation du nombre d'heures de travail et un tarif horaire sont à renseigner à la cliente. 
