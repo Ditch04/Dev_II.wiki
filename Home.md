@@ -19,9 +19,9 @@ L’objectif final est de développer un outil de monitoring permettant à Mme D
 Sur cet outil elle a besoin :
 
 * d’un dashboard qui lui donne des informations sur le bon fonctionnement ou non des différents sites webs à savoir :
-   * le site est fonctionnel ou non
-   * le type de problème qui doit être assez précis (code, serveur, connectivité IP,…)
-   * un monitoring des performances (temps de chargement, délais,..)
+  * le site est fonctionnel ou non
+  * le type de problème qui doit être assez précis (code, serveur, connectivité IP,…)
+  * un monitoring des performances (temps de chargement, délais,..)
 
 * d’une interface en ligne de commandes lui permettant d’aller vérifier l’état d’un site (voir les ports ouverts sur le serveur, temps de chargement page accueil)
 
