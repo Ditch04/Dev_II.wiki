@@ -79,7 +79,10 @@ La cliente ne fait pas de développement informatique et ne nous a donc pas impo
 
 Une réunion avec la cliente est prévue toute les 2 semaines afin de lui présenter l'avancée du projet. Elle aimerait que l'application soit utilisable avant la session d'examens de janvier pour l'aider à l'y préparer. 
 
-### Budget 
+### MVP
+Le produit minimal fonctionnel est un tas de quelques flash cards, présentant une question ou définition, et révélant la définition. 
+
+### Cadre budgétaire 
 
 Aucune limite de budget n'est fixée. 
 
