@@ -1,6 +1,6 @@
 # DEV II
 
-## Cahier des charges fictif 
+<details> <summary>## Cahier des charges fictif </summary>
 
 ### Présentation du client 
 
@@ -44,3 +44,5 @@ Le produit minimal fonctionnel est un petit programme en lignes de commandes qui
 ### Cadre budgétaire 
 
 une estimation du nombre d'heures de travail et un tarif horaire sont à renseigner à la cliente. 
+
+</details>
