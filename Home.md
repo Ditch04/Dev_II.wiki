@@ -58,7 +58,7 @@ Notre cliente a pour habitude de réviser ses cours à l'aide de flash cards sur
 
 ### Objectif 
 
-L'objectif est de développer une application lui permettant de créer des flash cards ainsi que de les trier, de manière à ne plus les perdre et gagner du temps dans l'organisation de son apprentissage. 
+L'objectif est de développer une application lui permettant de créer des flash cards ainsi que de les trier, de manière à ne plus les perdre et gagner du temps dans l'organisation de son apprentissage. Le projet pourra par la suite être partagé à tous les étudiants en droit ou non, désirant utiliser des flash cards pour leurs révisions. 
 
 ### Besoins métiers 
 
