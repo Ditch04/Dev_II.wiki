@@ -31,7 +31,7 @@ Sur cet outil elle a besoin :
 
 * d’un système de notification en cas de problème (à discuter en profondeur)
 
-* chaque site doit pouvoir être monitoré individuellement : pouvoir sélectionner les tests à appliquer ainsi que les données à conserver dans l'historique des performances et disponibilité 
+* chaque site doit pouvoir être monitoré individuellement : possibilité de sélectionner les tests à appliquer ainsi que les données à conserver dans l'historique des performances et disponibilité 
 
 ### Contraintes techniques
 
