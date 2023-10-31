@@ -12,20 +12,26 @@ La maintenance est la partie du travail qui lui prend le plus de temps car chaqu
 
 ### Objectif
 
-L’objectif final est de développer un outil de monitoring permettant à Mme Durant de gagner du temps sur la maintenance des sites webs à sa charge, à savoir un outil qui lui permette de gérer tous ces sites en lui indiquant le bon fonctionnement ou non de ces derniers mais également l’origine de la panne et lui permettant de réagir rapidement.
+L’objectif final est de développer un outil de monitoring permettant à Mme Durant de gagner du temps sur la maintenance des sites web à sa charge, à savoir un outil qui lui permette de gérer tous ces sites en lui indiquant le bon fonctionnement ou non de ces derniers mais également l’origine de la panne et lui permettant de réagir rapidement.
+
+### Profils utilisateurs
+
+L'outil de monitoring est développé spécialement pour Mme Durant mais il pourrait, par la suite, être rendu accessible à tous développeurs web souhaitant un outil regroupant tous ses sites web en un même lieu afin de lui faciliter la tâche de monitoring. 
 
 ### Besoins métiers 
 
 Sur cet outil elle a besoin :
 
 * d’un dashboard qui lui donne des informations sur le bon fonctionnement ou non des différents sites webs à savoir :
-  * le site est fonctionnel ou non
-  * le type de problème qui doit être assez précis (code, serveur, connectivité IP,…)
+  * le site est fonctionnel ou non : les pages se chargent correctement (contenu texte/images, pas de problèmes d'affichages, pas de code d'erreur, pas de chargement anormalement long,..), toutes les fonctionnalités sont accessibles (boutons, payements, liens fonctionnels,..)   
+  * le type de problème qui doit être assez précis (code source, chargement, serveur, connectivité IP,…)
   * un monitoring des performances (temps de chargement, délais,..)
 
 * d’une interface en ligne de commandes lui permettant d’aller vérifier l’état d’un site (voir les ports ouverts sur le serveur, temps de chargement page accueil)
 
 * d’un système de notification en cas de problème (à discuter en profondeur)
+
+* chaque site doit pouvoir être monitoré individuellement : pouvoir sélectionner les tests à appliquer ainsi que les données à conserver dans l'historique des performances et disponibilité 
 
 ### Contraintes techniques
 
