@@ -17,9 +17,9 @@ L'objectif est de développer une application lui permettant de créer des flash
 Sur cette app, elle a besoin de/d' : 
 * Créer des flash cards : le recto comporte la définition, le texte à trou ou choix multiple et la réponse se trouve au verso
 * Trier les flash cards : 
- * par cours
- * par thème 
- * selon une logique bien précise pour perfectionner la mémorisation : un premier tas existe, celui de la révision quotidienne, lorsqu'une carte est tirée, si la réponse est juste, on la déplace dans le tas où la révision se fait tous les 2 jours, puis de ce tas, si la réponse est toujours juste, vers la révision hebdomadaire. Par contre, si la réponse est fausse, la carte remonte dans le tas précédent, ou reste dans le même tas si elle se trouvait dans celui de la révision quotidienne. 
+  * par cours
+  * par thème 
+  * selon une logique bien précise pour perfectionner la mémorisation : un premier tas existe, celui de la révision quotidienne, lorsqu'une carte est tirée, si la réponse est juste, on la déplace dans le tas où la révision se fait tous les 2 jours, puis de ce tas, si la réponse est toujours juste, vers la révision hebdomadaire. Par contre, si la réponse est fausse, la carte remonte dans le tas précédent, ou reste dans le même tas si elle se trouvait dans celui de la révision quotidienne. 
 * pouvoir utiliser la carte dans les deux sens pour celles contenant une définition : savoir donner le terme depuis la définition et inversement. 
 * une fonctionnalité lui permettant de vérifier si tous les concepts liés à une interro sont connus 
 
