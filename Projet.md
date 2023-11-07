@@ -1,1 +1,39 @@
-# Projet
+## Cahier des charges du projet 
+
+### Présentation du client 
+
+Mme Isadora Delatour est étudiante en droit. 
+
+### Présentation du contexte 
+
+Notre cliente a pour habitude de réviser ses cours à l'aide de flash cards sur lesquelles elle inscrit des définitions, textes à trous, etc. Cependant, il lui arrive parfois de les mélanger entre différents sujets, ou pire, de les perdre. Elle aimerait donc informatiser ces flash cards. Elle n'a pas de connaissance en informatique, raison pour laquelle elle se tourne vers nous pour réaliser son projet. Elle aimerait par la suite partager l'application avec ses amis. 
+
+### Objectif 
+
+L'objectif est de développer une application lui permettant de créer des flash cards ainsi que de les trier, de manière à ne plus les perdre et gagner du temps dans l'organisation de son apprentissage. Le projet pourra par la suite être partagé à tous les étudiants en droit ou non, désirant utiliser des flash cards pour leurs révisions. 
+
+### Besoins métiers 
+
+Sur cette app, elle a besoin de/d' : 
+* Créer des flash cards : le recto comporte la définition, le texte à trou ou choix multiple et la réponse se trouve au verso
+* Trier les flash cards : 
+ * par cours
+ * par thème 
+ * selon une logique bien précise pour perfectionner la mémorisation : un premier tas existe, celui de la révision quotidienne, lorsqu'une carte est tirée, si la réponse est juste, on la déplace dans le tas où la révision se fait tous les 2 jours, puis de ce tas, si la réponse est toujours juste, vers la révision hebdomadaire. Par contre, si la réponse est fausse, la carte remonte dans le tas précédent, ou reste dans le même tas si elle se trouvait dans celui de la révision quotidienne. 
+* pouvoir utiliser la carte dans les deux sens pour celles contenant une définition : savoir donner le terme depuis la définition et inversement. 
+* une fonctionnalité lui permettant de vérifier si tous les concepts liés à une interro sont connus 
+
+### Contraintes techniques 
+
+La cliente ne fait pas de développement informatique et ne nous a donc pas imposé de contraintes techniques. 
+
+### Méthode et planning 
+
+Une réunion avec la cliente est prévue toute les 2 semaines afin de lui présenter l'avancée du projet. Elle aimerait que l'application soit utilisable avant la session d'examens de janvier pour l'aider à l'y préparer. 
+
+### MVP
+Le produit minimal fonctionnel est un tas de quelques flash cards, présentant une question ou définition, et révélant la réponse correcte. 
+
+### Cadre budgétaire 
+
+Aucune limite de budget n'est fixée. 
