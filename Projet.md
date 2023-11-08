@@ -45,3 +45,5 @@ Notre projet est composé de quatre classes.
 * Une flashcard appartient à un et un seul thème
 * Une flashcard ne peut se trouver que dans une seule pile 
 * Une pile est composée de 0 ou plusieurs flashcards
+
+<img width="770" alt="Capture d’écran 2023-11-08 à 22 03 46" src="https://github.com/Ditch04/Dev_II/assets/119525664/b90b73f3-7b2c-4bfd-b0ae-459921ef054a">
