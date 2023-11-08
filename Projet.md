@@ -37,3 +37,11 @@ Le produit minimal fonctionnel est un tas de quelques flash cards, présentant u
 ### Cadre budgétaire 
 
 Aucune limite de budget n'est fixée. 
+
+## Diagramme UML
+Notre projet est composé de quatre classes. 
+* Un flashcardGame utilise une pile de flashcard 
+* Un flashcardGame contient au moins une flashcard
+* Une flashcard appartient à un et un seul thème
+* Une flashcard ne peut se trouver que dans une seule pile 
+* Une pile est composée de 0 ou plusieurs flashcards
