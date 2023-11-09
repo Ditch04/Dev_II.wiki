@@ -57,3 +57,5 @@ Notre projet est composé de quatre classes :
 
 ## Diagramme d'architecture
 L'architecture de notre projet n'est pas très complexe. Elle est composée de l'application en python, d'une interface graphique et d'une base de données en SQLite. La base de données contient toutes les flashcards. L'application vient chercher des flashcards dans la base de donnée lors du chargement d'une partie. La GUI va afficher la carte qui a été tirée. 
+
+![archi](https://github.com/Ditch04/Dev_II/assets/42241901/8b9e474d-debe-4154-bfa9-fe6745c493d6)
