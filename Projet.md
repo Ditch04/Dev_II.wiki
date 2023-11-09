@@ -53,3 +53,7 @@ Notre projet est composé de quatre classes :
   * Un Thème est composé de plusieurs piles 
 
 <img width="751" alt="Capture d’écran 2023-11-08 à 22 25 28" src="https://github.com/Ditch04/Dev_II/assets/119525664/fde5c2c5-ace4-48e9-9e13-1ffa61f59890">
+
+
+## Diagramme d'architecture
+L'architecture de notre projet n'est pas très complexe. Elle est composée de l'application en python, d'une interface graphique et d'une base de données en SQLite. La base de données contient toutes les flashcards. L'application vient chercher des flashcards dans la base de donnée lors du chargement d'une partie. La GUI va afficher la carte qui a été tirée. 
