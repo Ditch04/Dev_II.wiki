@@ -40,10 +40,10 @@ Aucune limite de budget n'est fixée.
 
 ## Diagramme UML
 Notre projet est composé de quatre classes : 
-* FlashCardGame qui est le jeu/ la pile de FlashCards utilisé dans la partie actuelle, il possède 2 paramètres : un `array` de flashCards et un `index` représentant la carte qui va être tirée. Il utilise, pour l'instant, 3 méthodes : ajouter une flashcard, tirer une flashcard et jouer. 
-* FlashCard qui est une carte mémo, elle possède 2 paramètres : `question` et `réponse` 
-* Thème qui représente le thème selon lequel sont triées les flashCards : son seul paramètre est un intitulé
-* Pile : une pile se trouve dans un thème et renseigne la récurrence de la révision des cartes : un seul paramètre qui est la récurrence
+* **FlashCardGame** qui est le jeu/ la pile de FlashCards utilisé dans la partie actuelle, il possède 2 paramètres : un `array` de flashCards et un `index` représentant la carte qui va être tirée. Il utilise, pour l'instant, 3 méthodes : ajouter une flashcard, tirer une flashcard et jouer. 
+* **FlashCard** qui est une carte mémo, elle possède 2 paramètres : `question` et `réponse` 
+* **Thème** qui représente le thème selon lequel sont triées les flashCards : son seul paramètre est un `intitulé`
+* ** Pile** : une pile se trouve dans un thème et renseigne la récurrence de la révision des cartes : un seul paramètre qui est la `récurrence`
 
   * Un flashCardGame utilise une pile de flashcard 
   * Un flashCardGame contient au moins une flashCard
