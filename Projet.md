@@ -59,3 +59,19 @@ Notre projet est composé de quatre classes :
 L'architecture de notre projet n'est pas très complexe. Elle est composée de l'application en python, d'une interface graphique et d'une base de données en SQLite. La base de données contient toutes les flashcards. L'application vient chercher des flashcards dans la base de donnée lors du chargement d'une partie. La GUI va afficher la carte qui a été tirée. 
 
 ![archi](https://github.com/Ditch04/Dev_II/assets/42241901/8b9e474d-debe-4154-bfa9-fe6745c493d6)
+
+
+## Planification et organisation 
+
+Le projet avance bien dans son ensemble, de nouvelles fonctionnalités sont ajoutées petit à petit. Le groupe travaille en harmonie et implémente les fonctionnalités ensemble de manière à ce que tout le monde comprenne le code. 
+Le projet est utilisable en lignes de commandes pour l'instant mais apporte clairement une valeur au client. 
+Il nous reste les tâches suivantes à réaliser : 
+- construire l'interface graphique 
+- séparer le jeu en plusieurs tas, donc améliorer la partie DB, le fichier lu en entrée
+- créer plusieurs types de flashcards (définition, choix multiples,...) 
+
+Echéances : 
+- 9/11 : présentation de l'implémentation du MVP 
+- 30/11 : présentation d'un incrément fonctionnel du projet 
+- 7/11 : présentation de l'interface graphique + implémenterons fonctionnel 
+- 14/11 : présentation du produit final 
