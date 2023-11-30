@@ -75,3 +75,10 @@ Echéances :
 - 30/11 : présentation d'un incrément fonctionnel du projet 
 - 7/11 : présentation de l'interface graphique + implémenterons fonctionnel 
 - 14/11 : présentation du produit final 
+
+
+## Implémentation fonctionnelle 30/11
+Les fonctionnalités suivantes ont été ajoutées : 
+- Sélectionner le fichier de flashcards à ouvrir avec argparse
+- créer une nouvelle flashcard (entrer la question et la réponse)
+- consignes des commandes du jeu sont données à chaque étape 
