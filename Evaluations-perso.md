@@ -51,9 +51,12 @@ une estimation du nombre d'heures de travail et un tarif horaire sont à renseig
 
 
 # TP 9 : validation de la classe fraction 
+ [Classes Fraction et FractionTest](https://github.com/Ditch04/Dev_II/tree/TP)
 ### Code coverage 
 On peut calculer le code coverage en installant le module 'coverage'. 
 
 <img width="465" alt="Capture d’écran 2023-12-11 à 11 36 55" src="https://github.com/Ditch04/Dev_II/assets/119525664/b9ac9e87-49be-4500-b279-0df007427e69">
 
 On peut voir que les tests couvrent 97% de la classe Fraction, ce qui est un bon code coverage. 
+
+
