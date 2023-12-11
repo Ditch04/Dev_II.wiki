@@ -60,3 +60,8 @@ On peut calculer le code coverage en installant le module 'coverage'.
 On peut voir que les tests couvrent 97% de la classe Fraction, ce qui est un bon code coverage. 
 
 
+# Utilisation de Git dans un projet en dehors du cours 
+
+Ce projet était le cours de Dev III que j'ai validé l'année dernière. Nous avons développé un site d'Ecommerce, ou nous mettions en vente des chaussures. Ce site a été développé en Node JS et Angular. 
+
+[Lien du Repository de ce projet](https://github.com/LoicDero/Ecommerce)
